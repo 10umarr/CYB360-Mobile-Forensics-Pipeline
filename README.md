@@ -70,4 +70,4 @@ The tool reports (about 1.5 GB per run, 220,224 files in total) and the evidence
 
 ## AI use
 
-Parts of the helper scripts and write-ups were drafted with help from Claude (Anthropic). The team ran every command, made every coding decision and checked every number against the custody log and workbooks.
+Parts of the helper scripts were drafted with help from Claude (Anthropic). The team ran every command, made every coding decision and checked every number against the custody log and workbooks.
