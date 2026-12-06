@@ -1,7 +1,7 @@
 # Validating an Automated Open-Source Forensic Pipeline for Mobile Incident Response
 
 CYB360 Capstone · AIBI Higher Education · 2026
-Team: Umar, Tasfique, Sultan
+Team: Muhammad Umar, Tasfiqur Rahman, Sultan Ahmed
 
 This project tests whether free, open-source tools can be trusted with phone evidence during a cyber incident. We ran ALEAPP (Android) and iLEAPP (iOS) three times each on two public reference phone images, logged every step in a chain-of-custody log, and compared the tools' output with a documented answer key.
 
