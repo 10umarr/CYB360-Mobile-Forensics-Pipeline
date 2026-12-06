@@ -1,0 +1,368 @@
+tsv_file,rows_run1,rows_run2,rows_run3,identical
+Account Configuration.tsv,29,29,29,yes
+Account Data.tsv,19,19,19,yes
+Address Book.tsv,4,4,4,yes
+Alarms.tsv,2,2,2,yes
+App Conduit.tsv,41,41,41,yes
+App Data.tsv,233,233,233,yes
+App Snapshots.tsv,288,288,288,yes
+App Store - Cached Requests.tsv,112,112,112,yes
+App Store Preferences.tsv,12,12,12,yes
+Apple ATX Images.tsv,357,357,357,yes
+Apple Email.tsv,272,272,272,yes
+Apple Maps Last Activity Camera.tsv,2,2,2,yes
+Apple Maps Significant Locations (routined).tsv,12,12,12,yes
+Apple Maps Significant Locations Visits (routined).tsv,14,14,14,yes
+Apple Maps Trips (routined).tsv,14,14,14,yes
+Apple Music Recent Search Terms.tsv,2,2,2,yes
+Apple Podcasts Episodes.tsv,1162,1162,1162,yes
+Apple Podcasts Shows.tsv,9,9,9,yes
+Apple Recents.tsv,26,26,26,yes
+Apple SMS Preview Cache.tsv,5,5,5,yes
+Apple Wallet - PK Passes.tsv,25,25,25,yes
+Apple Wallet Cards.tsv,2,2,2,yes
+Apple Watch Mail Accounts.tsv,2,2,2,yes
+Apple Watch Mail Mailboxes.tsv,5,5,5,yes
+Apple Watch Mail Synced Messages.tsv,41,41,41,yes
+Apple Watch Registry Devices.tsv,2,2,2,yes
+Apple Watch Registry History.tsv,85,85,85,yes
+Apple Watch Weather Cities.tsv,4,4,4,yes
+Application Permissions.tsv,257,257,257,yes
+Application Snapshot lastUsedDate.tsv,60,60,60,yes
+Application Snapshot.tsv,354,354,354,yes
+Application State.tsv,88,88,88,yes
+Application User Defaults.tsv,2944,2944,2944,yes
+Apps - Container Activity Only.tsv,138,138,138,yes
+Apps - Historical Combined.tsv,861,861,861,yes
+Apps - Installed.tsv,60,60,60,yes
+Apps - Itunes Metadata.tsv,39,39,39,yes
+Apps - Uninstalled.tsv,22,22,22,yes
+Backup Settings.tsv,8,8,8,yes
+Battery UI - Per-App Runtime.tsv,19,19,19,yes
+Battery UI - Snapshots and Upgrade Marker.tsv,2,2,2,yes
+Battery UI - Time Buckets.tsv,37,37,37,yes
+Bluetooth Other LE.tsv,96,96,96,yes
+Bluetooth Paired LE.tsv,6,6,6,yes
+Bluetooth Paired.tsv,5,5,5,yes
+Bundle ID by AppGroup & PluginKit IDs.tsv,459,459,459,yes
+Burner Accounts.tsv,2,2,2,yes
+Burner Cache Accounts.tsv,3,3,3,yes
+Burner Cache Contacts.tsv,4,4,4,yes
+Burner Cache Messages.tsv,18,18,18,yes
+Burner Cache Numbers.tsv,4,4,4,yes
+Burner Contacts.tsv,4,4,4,yes
+Burner Messages.tsv,9,9,9,yes
+Burner Numbers.tsv,2,2,2,yes
+Cache Locations.tsv,89663,89663,89663,yes
+Calendar Events.tsv,120,120,120,yes
+Calendar List.tsv,15,15,15,yes
+Call History - Group Call.tsv,33,33,33,yes
+Call History.tsv,33,33,33,yes
+Cellular Wireless.tsv,53,53,53,yes
+Cloud Configuration Details.tsv,6,6,6,yes
+CloudKit Shares.tsv,9,9,9,yes
+CommCenter - PersonalWallet Field.tsv,2,2,2,yes
+Connected Device Information - Connected Device and OS History.tsv,3,3,3,yes
+Connected Device Information - Consolidated Connected Device History.tsv,3,3,3,yes
+Connected Devices.tsv,4,4,4,yes
+Connections.tsv,53,53,53,yes
+Contacts Me Card Donations.tsv,8,8,8,yes
+Control Center Configuration.tsv,6,6,6,yes
+Cookies - Binary Cookies.tsv,369,369,369,yes
+Core Accessories - UserEventAgent.tsv,26,26,26,yes
+Crashlytics - Analytics Events.tsv,57,57,57,yes
+DHCP Received List.tsv,7,7,7,yes
+Data Usage.tsv,625,625,625,yes
+Device Data.tsv,33,33,33,yes
+Diagnostic Logd Time Zone and Shutdown Events.tsv,2,2,2,yes
+Discord - Account.tsv,2,2,2,yes
+Discord - Chats.tsv,11,11,11,yes
+Discord - Device and Sessions.tsv,2,2,2,yes
+Discord - Selected Guilds and Channels.tsv,28,28,28,yes
+Discord Cache.tsv,3143,3143,3143,yes
+Dust - Account.tsv,2,2,2,yes
+Dust - Contacts.tsv,3,3,3,yes
+Dust - Profile Picture Metadata.tsv,3,3,3,yes
+Emoji Preferences.tsv,3,3,3,yes
+Files App - Favourite files.tsv,2,2,2,yes
+Files App - Files stored in iCloud Drive.tsv,39,39,39,yes
+Files App - OS Build History (boot_history).tsv,2,2,2,yes
+Files App - iCloud Application List.tsv,24,24,24,yes
+Files App - iCloud Drive server files.tsv,17,17,17,yes
+Files App - iCloud Drive upload queue.tsv,2,2,2,yes
+Files App - iCloud Sync Device Names.tsv,2,2,2,yes
+Find My Devices Cache.tsv,4,4,4,yes
+Find My FMFD Devices.tsv,2,2,2,yes
+Find My Owner Cache.tsv,2,2,2,yes
+Find My iPhone Settings.tsv,6,6,6,yes
+Fitbit - Daily Activity Stats.tsv,63,63,63,yes
+Fitbit - Exercise Sessions.tsv,6,6,6,yes
+GeoD Maptiles.tsv,1525,1525,1525,yes
+Geolocation - Applications.tsv,28,28,28,yes
+Geolocation - PD Place Cache.tsv,666,666,666,yes
+Get Apple Maps search history.tsv,8,8,8,yes
+Google Cast Framework - Devices.tsv,2,2,2,yes
+Google Cast Framework - Networks.tsv,4,4,4,yes
+Google Measurement - App Analytics Store.tsv,177,177,177,yes
+Health - Achievements.tsv,9,9,9,yes
+Health - Device - Watch Worn Data.tsv,16,16,16,yes
+Health - Flights Climbed.tsv,242,242,242,yes
+Health - Headphone Audio Levels.tsv,9,9,9,yes
+Health - Heart Rate.tsv,3652,3652,3652,yes
+Health - Height Samples.tsv,2,2,2,yes
+Health - Provenances.tsv,32,32,32,yes
+Health - Resting Heart Rate.tsv,95,95,95,yes
+Health - Source Devices.tsv,5,5,5,yes
+Health - Steps.tsv,5545,5545,5545,yes
+Health - Walking + Running Distance.tsv,5833,5833,5833,yes
+Health - Weight Samples.tsv,1106,1106,1106,yes
+Health - Workouts.tsv,7,7,7,yes
+HomeKit Accessories and Devices.tsv,4,4,4,yes
+HomeKit Homes.tsv,2,2,2,yes
+HomeKit Users.tsv,2,2,2,yes
+Houseparty - Account.tsv,2,2,2,yes
+Houseparty - Contacts.tsv,3,3,3,yes
+Houseparty - Direct Messages.tsv,6,6,6,yes
+Houseparty - Phone Contacts.tsv,3,3,3,yes
+Houseparty - Video Rooms.tsv,4,4,4,yes
+IMEI - IMSI.tsv,23,23,23,yes
+IMO HD Chat - Contacts.tsv,3,3,3,yes
+IMO HD Chat - Key Values.tsv,8,8,8,yes
+IMO HD Chat - Messages.tsv,6,6,6,yes
+Identity Lookup Service.tsv,60,60,60,yes
+Instagram Threads Calls.tsv,11,11,11,yes
+Instagram Threads.tsv,31,31,31,yes
+InteractionC - Attachments.tsv,6,6,6,yes
+InteractionC - Contacts.tsv,185,185,185,yes
+Keyboard Application Usage.tsv,476,476,476,yes
+Keyboard Dynamic Lexicon.tsv,12,12,12,yes
+Keyboard Input Contexts.tsv,12,12,12,yes
+Keyboard Text Replacements.tsv,2,2,2,yes
+Keyboard Usage Stats.tsv,3,3,3,yes
+Kik Attachments Bplist Metadata.tsv,3,3,3,yes
+Kik Messages.tsv,7,7,7,yes
+Kik Named User Records.tsv,2,2,2,yes
+Kik Pending Uploads.tsv,2,2,2,yes
+Kik Users.tsv,5,5,5,yes
+LSC - clients.plist.tsv,6,6,6,yes
+LSC - com.apple.locationd.plist.tsv,8,8,8,yes
+LSC - com.apple.routined.plist.tsv,25,25,25,yes
+Line - Calls.tsv,5,5,5,yes
+Line - Encrypted Chats.tsv,4,4,4,yes
+Line - Message Attachments.tsv,3,3,3,yes
+Line - Messages.tsv,26,26,26,yes
+Line - Synced Contacts.tsv,3,3,3,yes
+Location Services.tsv,8,8,8,yes
+Locationd Cache - Cell Locations.tsv,310,310,310,yes
+Locationd Cache - Motion State History.tsv,1904,1904,1904,yes
+Locationd Cache - Wi-Fi Locations.tsv,561,561,561,yes
+Locationd Cache - Wi-Fi Tiles.tsv,58,58,58,yes
+Lockdown Pair Records.tsv,5,5,5,yes
+Lockdownd Events.tsv,23,23,23,yes
+MeWe - Account Information.tsv,2,2,2,yes
+MeWe - Chats.tsv,12,12,12,yes
+MeWe - Contacts.tsv,6,6,6,yes
+MeWe - Groups.tsv,2,2,2,yes
+MeWe - Posts.tsv,588,588,588,yes
+Media Cache - CachedMedia.tsv,7,7,7,yes
+Media Library - Database Properties.tsv,32,32,32,yes
+Media Library.tsv,302,302,302,yes
+Media Remote Stored Dates.tsv,2,2,2,yes
+Media Remote System Endpoint.tsv,3,3,3,yes
+Meta Apps - Time In App.tsv,11,11,11,yes
+Mobile Activation Logs.tsv,39,39,39,yes
+Mobile Backup Plist Settings com-apple-MobileBackup-plist.tsv,4,4,4,yes
+Network Interface Identifiers.tsv,10,10,10,yes
+Notes - Encryption Key Hashes.tsv,4,4,4,yes
+Notes - Password Protected.tsv,3,3,3,yes
+Notes.tsv,7,7,7,yes
+Notifications.tsv,90,90,90,yes
+OS Analytics - Network Usage Baseline.tsv,180,180,180,yes
+Onion Browser - Bookmarks.tsv,11,11,11,yes
+Onion Browser - HSTS Cache.tsv,67304,67304,67304,yes
+ParseCD Cache.tsv,5,5,5,yes
+Personalization Portrait - Locations.tsv,125,125,125,yes
+Ph001.1-Asset Basic Data-PhDaPsql.tsv,58,58,58,yes
+Ph002.1-Asset Basic Data & GenAlbum Data-PhDaPsql.tsv,58,58,58,yes
+Ph003.1-Trashed Recently Deleted-PhDaPsql.tsv,6,6,6,yes
+Ph005.1-Assets have valid locations-PhDaPsql.tsv,5,5,5,yes
+Ph006.1-View and Play Data-PhDaPsql.tsv,45,45,45,yes
+Ph008.1-Has Adjustment-PhDaPsql.tsv,4,4,4,yes
+Ph020.1-Album Records NAD-PhDaPsql.tsv,41,41,41,yes
+Ph021-Non-Shared Album Records NAD-PhDaPsql.tsv,3,3,3,yes
+Ph022-Assets in Non-Shared Albums-PhDaPsql.tsv,6,6,6,yes
+Ph080-Com-Apple-MobileSlideshow-Plist.tsv,27,27,27,yes
+Ph081-Com-Apple-Camera-Plist.tsv,19,19,19,yes
+Ph083-Com-Apple-PurpleBuddy-Plist.tsv,35,35,35,yes
+Photos.sqlite EXIF Analysis.tsv,226,226,226,yes
+Photos.sqlite Metadata.tsv,79,79,79,yes
+Playback Session Archives.tsv,4,4,4,yes
+PowerLog - Application Runtime.tsv,13702,13702,13702,yes
+PowerLog - Application State.tsv,14879,14879,14879,yes
+PowerLog - Audio Routing.tsv,177,177,177,yes
+PowerLog - Autolock Events.tsv,161,161,161,yes
+PowerLog - Battery Level.tsv,7660,7660,7660,yes
+PowerLog - Camera State.tsv,224,224,224,yes
+PowerLog - Device Lock State.tsv,84,84,84,yes
+PowerLog - Device Power State.tsv,19006,19006,19006,yes
+PowerLog - Display State.tsv,1446,1446,1446,yes
+PowerLog - In Call Service.tsv,92,92,92,yes
+PowerLog - Lightning Connector Status.tsv,2050,2050,2050,yes
+PowerLog - Network Usage.tsv,2431,2431,2431,yes
+PowerLog - Time Zone.tsv,16,16,16,yes
+PowerLog - Torch.tsv,11,11,11,yes
+Preferences PList.tsv,5,5,5,yes
+Purchased Apps History (storeUser).tsv,42,42,42,yes
+Quick Look Thumbnails.tsv,22,22,22,yes
+React Native Async Storage Manifest.tsv,10,10,10,yes
+Reddit Post History.tsv,207,207,207,yes
+Reddit Subreddit Subscriptions.tsv,18,18,18,yes
+Routined Learned Visits (Cloud-V2.sqlite).tsv,28,28,28,yes
+Routined Vehicle Events (Local.sqlite).tsv,60,60,60,yes
+Routined Visits (Cache.sqlite).tsv,35,35,35,yes
+SMS & iMessage - Link Previews.tsv,2,2,2,yes
+SMS.tsv,84,84,84,yes
+Safari Browser - Bookmarks.tsv,13,13,13,yes
+Safari Browser - Cache Records.tsv,7,7,7,yes
+Safari Browser - Favicons.tsv,9,9,9,yes
+Safari Browser - History Tags.tsv,2,2,2,yes
+Safari Browser - History.tsv,17,17,17,yes
+Safari Browser - Recent Web Searches.tsv,3,3,3,yes
+Safari Browser - Search Terms.tsv,7,7,7,yes
+Safari Browser - Tabs (BrowserState).tsv,11,11,11,yes
+Safari Browser - iCloud Tabs.tsv,3,3,3,yes
+Screen Time Store - Blueprints and Configurations.tsv,2,2,2,yes
+Screen Time Store - Change History.tsv,308,308,308,yes
+Screen Time Store - Deleted Rows.tsv,1658,1658,1658,yes
+Screen Time Store - Installed Apps.tsv,76,76,76,yes
+Screen Time Store - Organization Settings.tsv,2,2,2,yes
+Screen Time Store - Settings.tsv,2,2,2,yes
+Screen Time Store - Usage.tsv,1205,1205,1205,yes
+Screen Time Store - Users and Devices.tsv,2,2,2,yes
+Signal - App Launches (logs).tsv,5,5,5,yes
+Signal - Call Events (logs).tsv,14,14,14,yes
+Skout - Cached Users.tsv,2,2,2,yes
+Skout - Chat Messages.tsv,10,10,10,yes
+Snapchat - Account.tsv,6,6,6,yes
+Snapchat - Conversations (arroyo.db).tsv,3,3,3,yes
+Snapchat - Memories Media.tsv,12,12,12,yes
+Snapchat - Memories Search Index.tsv,12,12,12,yes
+Snapchat - Memories.tsv,12,12,12,yes
+Spotify - Account.tsv,2,2,2,yes
+Spotify - Followed Artists.tsv,15,15,15,yes
+Spotify - Play History.tsv,5,5,5,yes
+Spotify - Player State.tsv,2,2,2,yes
+SpringBoard Wallpaper.tsv,7,7,7,yes
+State - Reboots.tsv,8,8,8,yes
+Subscriber Info.tsv,2,2,2,yes
+Suggestions Store - URLs.tsv,29,29,29,yes
+Sysdiagnose - Account Devices.tsv,3,3,3,yes
+Sysdiagnose - Associated Domains (swcutil).tsv,162,162,162,yes
+Sysdiagnose - Bluetooth Devices.tsv,7,7,7,yes
+Sysdiagnose - Bluetooth Status.tsv,7,7,7,yes
+Sysdiagnose - Device Info.tsv,2,2,2,yes
+Sysdiagnose - Disks.tsv,7,7,7,yes
+Sysdiagnose - Network Extension Configurations.tsv,3,3,3,yes
+Sysdiagnose - Network Extension Path Rule Groups.tsv,3,3,3,yes
+Sysdiagnose - Network Services.tsv,9,9,9,yes
+Sysdiagnose - Shutdown Log Processes.tsv,538,538,538,yes
+Sysdiagnose - Shutdown Log Reboots.tsv,4,4,4,yes
+Sysdiagnose - Spin Dump Info.tsv,3,3,3,yes
+Sysdiagnose - Spin Dump Processes.tsv,289,289,289,yes
+Sysdiagnose - Wifi Status.tsv,29,29,29,yes
+Sysdiagnose - iCloud Drive Containers (brctl).tsv,24,24,24,yes
+Sysdiagnose - iCloud Drive Sync State (brctl).tsv,16,16,16,yes
+Sysdiagnose - iCloud Drive Version History (brctl).tsv,4,4,4,yes
+Sysdiagnose Process - Tree.tsv,2,2,2,yes
+System Version plist.tsv,13,13,13,yes
+Telegram Accounts.tsv,2,2,2,yes
+Telegram Cached Peer Details.tsv,3,3,3,yes
+Telegram Chats.tsv,3,3,3,yes
+Telegram Contacts & Peers.tsv,5,5,5,yes
+Telegram Device Contacts.tsv,3,3,3,yes
+Telegram Message Tags.tsv,6,6,6,yes
+Telegram Messages.tsv,39,39,39,yes
+Telegram Peer Presence.tsv,4,4,4,yes
+Telegram Settings.tsv,14,14,14,yes
+TextNow - Account.tsv,2,2,2,yes
+TextNow - Calls.tsv,3,3,3,yes
+TextNow - Contacts.tsv,9,9,9,yes
+TextNow - Messages.tsv,151,151,151,yes
+TikTok - Contacts.tsv,4,4,4,yes
+TikTok - Messages.tsv,10,10,10,yes
+TikTok - Published Videos.tsv,2,2,2,yes
+Timers.tsv,2,2,2,yes
+Timezone Set.tsv,2,2,2,yes
+Tutanota - Push Registration.tsv,2,2,2,yes
+Twitter X - Direct Message Users.tsv,3,3,3,yes
+Twitter X - Direct Messages.tsv,17,17,17,yes
+User Settings Values.tsv,21,21,21,yes
+User Settings.tsv,353,353,353,yes
+Venmo - Transactions.tsv,31,31,31,yes
+Venmo - Users.tsv,43,43,43,yes
+Viber - Chats.tsv,11,11,11,yes
+Viber - Contacts.tsv,4,4,4,yes
+Viber - Settings.tsv,15,15,15,yes
+Voice-Triggers.tsv,7,7,7,yes
+Weather App - Locations.tsv,4,4,4,yes
+WebKit - Website Data Origins.tsv,23,23,23,yes
+WebKit Cache Records.tsv,1648,1648,1648,yes
+WhatsApp - Contacts.tsv,4,4,4,yes
+WhatsApp - Group Events.tsv,6,6,6,yes
+WhatsApp - Log Sessions.tsv,3,3,3,yes
+WhatsApp - Messages.tsv,13,13,13,yes
+Wi-Fi ThreeBars - Access Points.tsv,5394,5394,5394,yes
+Wi-Fi ThreeBars - Downloaded Tiles.tsv,57,57,57,yes
+Wi-Fi ThreeBars - Networks.tsv,136,136,136,yes
+WiFi BSS List.tsv,8,8,8,yes
+WiFi Known Networks Info.tsv,3,3,3,yes
+WiFi Known Networks Times.tsv,3,3,3,yes
+WiFi Network Store - Geotags.tsv,4,4,4,yes
+WiFi Network Store - Networks.tsv,3,3,3,yes
+Wickr - Account Settings.tsv,2,2,2,yes
+Wickr - Conversations (No Names).tsv,3,3,3,yes
+Wickr - Files (Metadata Only).tsv,2,2,2,yes
+Wickr - Messages (Metadata Only).tsv,6,6,6,yes
+Wickr - Secex_App Records.tsv,7,7,7,yes
+Wickr - Users (Hashes Only).tsv,4,4,4,yes
+Wipe Indicators.tsv,3,3,3,yes
+Wire Secure Messenger Accounts.tsv,2,2,2,yes
+Wire Secure Messenger Contacts.tsv,3,3,3,yes
+Wire Secure Messenger Media.tsv,5,5,5,yes
+Wire Secure Messenger Messages.tsv,13,13,13,yes
+Wire Secure Messenger Users and Clients.tsv,13,13,13,yes
+WorldClock.tsv,3,3,3,yes
+Zoom - Call History.tsv,2,2,2,yes
+Zoom - Chat Messages.tsv,7,7,7,yes
+Zoom - Giphy Images.tsv,9,9,9,yes
+Zoom - Shared Files.tsv,3,3,3,yes
+fsCachedData.tsv,1057,1057,1057,yes
+iCloud Backup Files.tsv,6433,6433,6433,yes
+iCloud Backup Snapshots.tsv,4,4,4,yes
+iCloud Quick Look.tsv,3,3,3,yes
+iCloud Wifi Networks.tsv,3,3,3,yes
+iOS ATXDatastore.tsv,162,162,162,yes
+iOS Diagnostic Reports - App Usage Ranges.tsv,366,366,366,yes
+iOS Diagnostic Reports - App and Process Crashes.tsv,10,10,10,yes
+iOS Diagnostic Reports - Index.tsv,100,100,100,yes
+iOS Diagnostic Reports - Jetsam Events and Stackshots.tsv,20,20,20,yes
+iOS Diagnostic Reports - Processes in Jetsam Snapshots.tsv,556,556,556,yes
+iOS Diagnostic Reports - Resource Exceptions.tsv,12,12,12,yes
+iOS Home Screen Layout - Visual.tsv,5,5,5,yes
+iOS Home Screen Layout.tsv,78,78,78,yes
+iOS Information.tsv,10,10,10,yes
+iOS Message Retention.tsv,2,2,2,yes
+interactionC Call History - Group Call.tsv,33,33,33,yes
+knowledgeC - App Activity.tsv,301,301,301,yes
+knowledgeC - App Usage.tsv,624,624,624,yes
+knowledgeC - App Web Usage.tsv,18,18,18,yes
+knowledgeC - Application In Focus.tsv,3988,3988,3988,yes
+knowledgeC - Battery Percentage.tsv,2797,2797,2797,yes
+knowledgeC - Device Lock Status.tsv,278,278,278,yes
+knowledgeC - Device Plugin Status.tsv,82,82,82,yes
+knowledgeC - Device Screen Status.tsv,1495,1495,1495,yes
+knowledgeC - Do Not Disturb.tsv,45,45,45,yes
+knowledgeC - Location Activity.tsv,10,10,10,yes
+knowledgeC - Media Playing.tsv,255,255,255,yes
+knowledgeC - Notification Usage.tsv,1076,1076,1076,yes
+mt.lastLaunch App Dates.tsv,23,23,23,yes

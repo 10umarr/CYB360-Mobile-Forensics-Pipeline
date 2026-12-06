@@ -1,0 +1,97 @@
+item_id,category,expected,search,kind
+A10-SMS-01,SMS,Here's Signal,Here's Signal,text
+A10-SMS-02,SMS,It looks like the messaging is run through the Messages app. Strange,run through the Messages app,text
+A10-SMS-03,SMS,It might be an attempt at unified messaging…?,attempt at unified messaging,text
+A10-SMS-04,SMS,Maybe?,Maybe?,text
+A10-SMS-05,SMS,It will be interesting to see where the messages are stored.,where the messages are stored,text
+A10-SMS-06,SMS,I am on my way to the coffee shop. Do you want anything?,on my way to the coffee shop,text
+A10-SMS-07,SMS,"No, thank you.","No, thank you.",text
+A10-CALL-01,Call log,Private Number,,
+A10-CALL-02,Call log,Private Number,,
+A10-CALL-03,Call log,Private Number,,
+A10-CALL-04,Call log,Private Number,,
+A10-CALL-05,Call log,Private Number,,
+A10-CALL-06,Call log,+332629243087,332629243087,digits
+A10-CALL-07,Call log,+1 919-512-1037,9195121037,digits
+A10-CALL-08,Call log,+1 575-586-3247,5755863247,digits
+A10-CALL-09,Call log,Duration about 11 seconds,,
+A10-CALL-10,Call log,Duration about 65 seconds,,
+A10-WEB-01,Web & search,magisk,magisk,text
+A10-WEB-02,Web & search,https://www.magiskmanager.com,magiskmanager.com,text
+A10-WEB-03,Web & search,MagiskManager-V7.5.1.apk,MagiskManager-V7.5.1.apk,text
+A10-WEB-04,Web & search,famicom,famicom,text
+A10-WEB-05,Web & search,how to hide my apps on android,how to hide my apps on android,text
+A10-WEB-06,Web & search,androidpit.com,androidpit.com,text
+A10-WEB-07,Web & search,best valentines day gifts,best valentines day gifts,text
+A10-WEB-08,Web & search,esquire.com,esquire.com,text
+A10-WA-01,WhatsApp,Hi there! I switched over.,I switched over,text
+A10-WA-02,WhatsApp,Awesome!,Awesome!,text
+A10-WA-03,WhatsApp,Image attachment,,
+A10-WA-04,WhatsApp,The Osbourne!,The Osbourne!,text
+A10-WA-05,WhatsApp,Image attachment,,
+A10-WA-06,WhatsApp,"Video call, about 70 seconds",,
+A10-WA-07,WhatsApp,"Audio call, about 70 seconds",,
+A10-WA-08,WhatsApp,Here I am!!,Here I am!!,text
+A10-WA-09,WhatsApp,Location pin,,
+A10-LOC-01,Location,"7629 Purfoy Road, Fuquay-Varina, North Carolina",Purfoy,text
+A10-LOC-02,Location,Route to 7629 Purfoy Road,Purfoy,text
+A10-LOC-03,Location,"Sir Walter Coffee, Holly Springs, North Carolina",Sir Walter Coffee,text
+A10-LOC-04,Location,Route to Sir Walter Coffee,Sir Walter Coffee,text
+A10-DEV-01,Device & connections,SSID CcookiesDcastleR5,CcookiesDcastleR5,text
+A10-DEV-02,Device & connections,Nissan (b4:ec:02:73:ff:93),b4:ec:02:73:ff:93,text
+A10-DEV-03,Device & connections,thisisdfir@gmail.com,thisisdfir@gmail.com,text
+A10-DEV-04,Device & connections,User 2 (thisisdfirtwo@gmail.com),thisisdfirtwo@gmail.com,text
+A10-DEV-05,Device & connections,"Android 10, build QQ1A.200105.003, Pixel 3",QQ1A.200105.003,text
+A10-DEL-01,Deleted & uninstalled,I am going to delete this message,I am going to delete this message,text
+A10-DEL-02,Deleted & uninstalled,Hey delete this message after you read it.,delete this message after you read it,text
+A10-DEL-03,Deleted & uninstalled,Test Document 7 (from Test Folder 1),Test Document 7,text
+A10-DEL-04,Deleted & uninstalled,Calculator Pro+ (vault app),Calculator Pro,text
+A10-DEL-05,Deleted & uninstalled,WeChat,com.tencent.mm,text
+I13-SMS-01,SMS,Test iMessage. I hope this is a blue bubble.,I hope this is a blue bubble,text
+I13-SMS-02,SMS,It is! We will still need to generate a green bubble at some point.,generate a green bubble,text
+I13-SMS-03,SMS,Image attachment,,
+I13-SMS-04,SMS,Here is Heather's paper from DFIR Review.,Heather's paper,text
+I13-SMS-05,SMS,Here is the sysdiagnose paper. Enjoy!,sysdiagnose paper,text
+I13-SMS-06,SMS,Hopefully this is a green message.,Hopefully this is a green message,text
+I13-SMS-07,SMS,It is. But there was some weird stuff at the end,weird stuff at the end,text
+I13-CALL-01,Call log,Duration about 22 seconds,,
+I13-CALL-02,Call log,Duration about 64 seconds,,
+I13-CALL-03,Call log,"FaceTime call, about 2 minutes",,
+I13-WEB-01,Web & search,when does mlb start 2020,when does mlb start 2020,text
+I13-WEB-02,Web & search,is the NHL going to resume?,is the NHL going to resume,text
+I13-WEB-03,Web & search,apple.com,apple.com,text
+I13-WEB-04,Web & search,Is Joe Exotic in jail?,Joe Exotic,text
+I13-WEB-05,Web & search,Did Carole Baskin feed her husband to a tiger?,Carole Baskin,text
+I13-WEB-06,Web & search,cultofmac.com,cultofmac.com,text
+I13-WEB-07,Web & search,dfir.pubpub.org,dfir.pubpub.org,text
+I13-WEB-08,Web & search,this week in 4n6,this week in 4n6,text
+I13-WEB-09,Web & search,https://thebinaryhick.blog,thebinaryhick.blog,text
+I13-WEB-10,Web & search,Pro Publica Onion site,propublica,text
+I13-WA-01,WhatsApp,What's up?!,What's up?!,text
+I13-WA-02,WhatsApp,Not much. Just waiting to hop on a conference call. You?,hop on a conference call,text
+I13-WA-03,WhatsApp,A little busy. Finished one report this morning and going to start a second one in a few minutes.,Finished one report this morning,text
+I13-WA-04,WhatsApp,Image attachment,,
+I13-WA-05,WhatsApp,Image attachment,,
+I13-WA-06,WhatsApp,"Audio call, about 75 seconds",,
+I13-WA-07,WhatsApp,"Video call, about 75 seconds",,
+I13-WA-08,WhatsApp,Location pin,,
+I13-WA-09,WhatsApp,Live location share,,
+I13-LOC-01,Location,"manhattan pizza (Manhattan Pizza, 305 Matthews Drive, Holly Springs NC 27540)",Manhattan Pizza,text
+I13-LOC-02,Location,"312 N Main Street, Holly Springs, NC",312 N Main,text
+I13-LOC-03,Location,"508 Ancient Oaks Drive, Holly Springs, NC",Ancient Oaks,text
+I13-LOC-04,Location,12 Oaks Country Club,12 Oaks,text
+I13-LOC-05,Location,Location: 12 Oaks Country Club,Pick up lunch,text
+I13-LOC-06,Location,Live location share,J-Device,text
+I13-DEV-01,Device & connections,SSID CcookiesDcastleR5,CcookiesDcastleR5,text
+I13-DEV-02,Device & connections,Vehicle name: Rogue,Rogue,text
+I13-DEV-03,Device & connections,"Series 4, 40 mm",Apple Watch,text
+I13-DEV-04,Device & connections,AirPods (model A1523),AirPods,text
+I13-DEV-05,Device & connections,Left Light Bulb,Left Light Bulb,text
+I13-DEV-06,Device & connections,thisisdfir@gmail.com,thisisdfir@gmail.com,text
+I13-DEV-07,Device & connections,"iPhone SE, iOS 13.3.1, build 17D50",17D50,text
+I13-DEL-01,Deleted & uninstalled,Facebook Messenger for Kids,Messenger Kids,text
+I13-DEL-02,Deleted & uninstalled,Facebook Messenger for Kids,Messenger Kids,text
+I13-DEL-03,Deleted & uninstalled,Picture deleted from conversation,,
+I13-DEL-04,Deleted & uninstalled,Picture moved to Recently Deleted,,
+I13-DEL-05,Deleted & uninstalled,Picture taken with Camera at 10:23,,
+I13-DEL-06,Deleted & uninstalled,Josh's Workout downloads removed,,

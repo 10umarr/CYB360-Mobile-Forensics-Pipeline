@@ -1,0 +1,54 @@
+timestamp_utc,run_id,operator,step,detail,sha256
+2026-11-24T12:51:29Z,MANUAL,mumar,acquired,images/Android_10.zip,fc123698689dfeed275cfe86b4a1ea8ba9dca0256fe59388b8a59590a3eff5bb
+2026-11-24T12:52:00Z,MANUAL,mumar,acquired,images/ios_13_3_1.zip,f194e8bbfb950a5a31d5308e8131a14ec602f12d6a3d9f2841d15f47d34b2643
+2026-11-24T13:03:31Z,MANUAL,mumar,extracted,evidence/android10/pixel3.zip,ca6918ef8b20486b6a5ded15609ac51318f377829480f93be3ba15364a8aa00a
+2026-11-24T13:03:58Z,MANUAL,mumar,extracted,evidence/ios13/13-3-1.tar,14852c9b0bda8f1a1efdb014a10aab0266cfdac2deec2629b2faa88154e3a6f5
+2026-11-25T10:25:50+00:00,A10-ALEAPP-R1,mumar,start,tool=ALEAPP version=b803da7f host=kali,
+2026-11-25T10:25:56+00:00,A10-ALEAPP-R1,mumar,hash_before,pixel3.zip,ca6918ef8b20486b6a5ded15609ac51318f377829480f93be3ba15364a8aa00a
+2026-11-25T10:25:56+00:00,A10-ALEAPP-R1,mumar,run_tool,python3 /home/mumar/tools/ALEAPP/aleapp.py -t zip -i evidence/android10/pixel3.zip -o out/A10-ALEAPP-R1,
+2026-11-25T10:27:50+00:00,A10-ALEAPP-R1,mumar,tool_finished,exit_code=0,
+2026-11-25T10:27:56+00:00,A10-ALEAPP-R1,mumar,hash_after,pixel3.zip,ca6918ef8b20486b6a5ded15609ac51318f377829480f93be3ba15364a8aa00a
+2026-11-25T10:27:56+00:00,A10-ALEAPP-R1,mumar,integrity_check,MATCH,
+2026-11-25T10:27:56+00:00,A10-ALEAPP-R1,mumar,end,output=out/A10-ALEAPP-R1,
+2026-11-25T10:27:56+00:00,A10-ALEAPP-R2,mumar,start,tool=ALEAPP version=b803da7f host=kali,
+2026-11-25T10:28:01+00:00,A10-ALEAPP-R2,mumar,hash_before,pixel3.zip,ca6918ef8b20486b6a5ded15609ac51318f377829480f93be3ba15364a8aa00a
+2026-11-25T10:28:01+00:00,A10-ALEAPP-R2,mumar,run_tool,python3 /home/mumar/tools/ALEAPP/aleapp.py -t zip -i evidence/android10/pixel3.zip -o out/A10-ALEAPP-R2,
+2026-11-25T10:29:38+00:00,A10-ALEAPP-R2,mumar,tool_finished,exit_code=0,
+2026-11-25T10:29:41+00:00,A10-ALEAPP-R2,mumar,hash_after,pixel3.zip,ca6918ef8b20486b6a5ded15609ac51318f377829480f93be3ba15364a8aa00a
+2026-11-25T10:29:41+00:00,A10-ALEAPP-R2,mumar,integrity_check,MATCH,
+2026-11-25T10:29:41+00:00,A10-ALEAPP-R2,mumar,end,output=out/A10-ALEAPP-R2,
+2026-11-25T10:29:42+00:00,A10-ALEAPP-R3,mumar,start,tool=ALEAPP version=b803da7f host=kali,
+2026-11-25T10:29:45+00:00,A10-ALEAPP-R3,mumar,hash_before,pixel3.zip,ca6918ef8b20486b6a5ded15609ac51318f377829480f93be3ba15364a8aa00a
+2026-11-25T10:29:45+00:00,A10-ALEAPP-R3,mumar,run_tool,python3 /home/mumar/tools/ALEAPP/aleapp.py -t zip -i evidence/android10/pixel3.zip -o out/A10-ALEAPP-R3,
+2026-11-25T10:30:55+00:00,A10-ALEAPP-R3,mumar,tool_finished,exit_code=0,
+2026-11-25T10:30:58+00:00,A10-ALEAPP-R3,mumar,hash_after,pixel3.zip,ca6918ef8b20486b6a5ded15609ac51318f377829480f93be3ba15364a8aa00a
+2026-11-25T10:30:58+00:00,A10-ALEAPP-R3,mumar,integrity_check,MATCH,
+2026-11-25T10:30:58+00:00,A10-ALEAPP-R3,mumar,end,output=out/A10-ALEAPP-R3,
+2026-11-25T10:48:48Z,MANUAL,mumar,note,version_note.txt,4ca5a3150f619fe45adcb2c80c8b531b30d24e2dbb19595c3d2ebed29ceb9d1f
+2026-11-25T10:52:22+00:00,I13-ILEAPP-R1,mumar,start,tool=iLEAPP version=62731d27 host=kali,
+2026-11-25T10:52:34+00:00,I13-ILEAPP-R1,mumar,hash_before,13-3-1.tar,14852c9b0bda8f1a1efdb014a10aab0266cfdac2deec2629b2faa88154e3a6f5
+2026-11-25T10:52:34+00:00,I13-ILEAPP-R1,mumar,run_tool,python3 /home/mumar/tools/iLEAPP/ileapp.py -t tar -i evidence/ios13/13-3-1.tar -o out/I13-ILEAPP-R1,
+2026-11-25T11:01:28+00:00,I13-ILEAPP-R1,mumar,tool_finished,exit_code=0,
+2026-11-25T11:01:39+00:00,I13-ILEAPP-R1,mumar,hash_after,13-3-1.tar,14852c9b0bda8f1a1efdb014a10aab0266cfdac2deec2629b2faa88154e3a6f5
+2026-11-25T11:01:39+00:00,I13-ILEAPP-R1,mumar,integrity_check,MATCH,
+2026-11-25T11:01:39+00:00,I13-ILEAPP-R1,mumar,end,output=out/I13-ILEAPP-R1,
+2026-11-25T11:01:40+00:00,I13-ILEAPP-R2,mumar,start,tool=iLEAPP version=62731d27 host=kali,
+2026-11-25T11:01:50+00:00,I13-ILEAPP-R2,mumar,hash_before,13-3-1.tar,14852c9b0bda8f1a1efdb014a10aab0266cfdac2deec2629b2faa88154e3a6f5
+2026-11-25T11:01:50+00:00,I13-ILEAPP-R2,mumar,run_tool,python3 /home/mumar/tools/iLEAPP/ileapp.py -t tar -i evidence/ios13/13-3-1.tar -o out/I13-ILEAPP-R2,
+2026-11-25T11:10:29+00:00,I13-ILEAPP-R2,mumar,tool_finished,exit_code=0,
+2026-11-25T11:10:40+00:00,I13-ILEAPP-R2,mumar,hash_after,13-3-1.tar,14852c9b0bda8f1a1efdb014a10aab0266cfdac2deec2629b2faa88154e3a6f5
+2026-11-25T11:10:40+00:00,I13-ILEAPP-R2,mumar,integrity_check,MATCH,
+2026-11-25T11:10:40+00:00,I13-ILEAPP-R2,mumar,end,output=out/I13-ILEAPP-R2,
+2026-11-25T11:10:40+00:00,I13-ILEAPP-R3,mumar,start,tool=iLEAPP version=62731d27 host=kali,
+2026-11-25T11:10:51+00:00,I13-ILEAPP-R3,mumar,hash_before,13-3-1.tar,14852c9b0bda8f1a1efdb014a10aab0266cfdac2deec2629b2faa88154e3a6f5
+2026-11-25T11:10:51+00:00,I13-ILEAPP-R3,mumar,run_tool,python3 /home/mumar/tools/iLEAPP/ileapp.py -t tar -i evidence/ios13/13-3-1.tar -o out/I13-ILEAPP-R3,
+2026-11-25T11:19:39+00:00,I13-ILEAPP-R3,mumar,tool_finished,exit_code=0,
+2026-11-25T11:19:50+00:00,I13-ILEAPP-R3,mumar,hash_after,13-3-1.tar,14852c9b0bda8f1a1efdb014a10aab0266cfdac2deec2629b2faa88154e3a6f5
+2026-11-25T11:19:50+00:00,I13-ILEAPP-R3,mumar,integrity_check,MATCH,
+2026-11-25T11:19:50+00:00,I13-ILEAPP-R3,mumar,end,output=out/I13-ILEAPP-R3,
+2026-11-25T11:32:20Z,MANUAL,mumar,outputs_hashed,output_hashes.txt,74b28343cc495699493ced00219d4a51abcbdacfa42d1d09632798699ef3606d
+2026-11-25T11:56:53Z,MANUAL,mumar,backup,evidence_package.zip,e86c0bba42aa3c64ca008dd938b11d5f82b2b5957dd2a5481f2ac3d72cee73e2
+2026-11-25T12:02:33Z,MANUAL,mumar,workbook_updated,CYB360_Lab_Data_Template.xlsx,42fb2855290229a38ae7afae8ddf30c6d34ca5ec0142355f135b8f923d5734a3
+2026-11-30T06:29:08Z,MANUAL,mumar,gt_prescreen,gt_search_A10.csv,385d3d939c8d99fe26c4e031f1edbd813bf75ae25d6cc99964bd50045df976d0
+2026-11-30T06:32:16Z,MANUAL,mumar,gt_prescreen,gt_search_I13.csv,4cd3ad2c9a6a1dca86e109a3aa26fec7ace9a3793f0ef7c4cafd5d0d3221750c
+2026-11-30T12:04:19Z,MANUAL,mumar,results_summary,presentation_results.md,6752522084b99e84c8b4add9df5e49ac07399e0ab82be6e288af69c8fc54d015

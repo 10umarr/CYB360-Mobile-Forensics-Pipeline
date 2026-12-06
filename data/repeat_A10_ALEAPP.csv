@@ -1,0 +1,231 @@
+tsv_file,rows_run1,rows_run2,rows_run3,identical
+ADB Authorizations.tsv,3,3,3,yes
+ADB Hosts.tsv,2,2,2,yes
+Account Sync Authorities.tsv,127,127,127,yes
+Accounts_ce.tsv,14,14,14,yes
+Accounts_de.tsv,57,57,57,yes
+Android Battery Stats Daily Package Changes.tsv,13,13,13,yes
+Android Battery Stats Daily.tsv,449,449,449,yes
+"Android Dropbox - App Crashes, ANRs and Errors.tsv",93,93,93,yes
+Android Dropbox - Boot and Restart Records.tsv,5,5,5,yes
+Android Dropbox - Other Entries.tsv,655,655,655,yes
+Android Settings Search.tsv,5,5,5,yes
+Android Tombstones.tsv,5,5,5,yes
+Android Users and Profiles.tsv,5,5,5,yes
+App Ops Permission Modes.tsv,235,235,235,yes
+App Ops Permissions.tsv,2939,2939,2939,yes
+App Standby Buckets.tsv,995,995,995,yes
+App Updates (Frosting.db).tsv,577,577,577,yes
+Authentication tokens.tsv,106,106,106,yes
+Blocked Numbers.tsv,3,3,3,yes
+Bluetooth Adapter Information.tsv,21,21,21,yes
+Bluetooth Connections.tsv,3,3,3,yes
+Bookmarks.tsv,2,2,2,yes
+Browser Data - Google searches (Mister Skinnylegs).tsv,15,15,15,yes
+Browser Data - History (Mister Skinnylegs).tsv,37,37,37,yes
+Browser Data - Localstorage (Mister Skinnylegs).tsv,141,141,141,yes
+Browser Data - Sessionstorage (Mister Skinnylegs).tsv,135,135,135,yes
+Build.tsv,8,8,8,yes
+Calendar - Calendars.tsv,3,3,3,yes
+Call Data Logs (Scone).tsv,65,65,65,yes
+Call Log Phone Accounts.tsv,4,4,4,yes
+Call logs .tsv,29,29,29,yes
+Cello - Google Drive.tsv,17,17,17,yes
+Chrome Accounts.tsv,3,3,3,yes
+Chrome Autofill - Entries.tsv,2,2,2,yes
+Chrome Autofill - Profiles.tsv,5,5,5,yes
+Chrome Browser Cache.tsv,1157,1157,1157,yes
+Chrome Sync - Device Info.tsv,5,5,5,yes
+Chrome Sync - Session Devices.tsv,3,3,3,yes
+Chrome Sync - Synced Tabs.tsv,11,11,11,yes
+Chromium Favicons.tsv,28,28,28,yes
+Chromium Site Permissions.tsv,3,3,3,yes
+Contacts.tsv,9,9,9,yes
+Cookies.tsv,331,331,331,yes
+Dex Usage (Legacy) - Cross-Package Code Loads.tsv,123,123,123,yes
+Dex Usage (Legacy) - Secondary Dex Loads.tsv,103,103,103,yes
+Digital Wellbeing - Component Events.tsv,12,12,12,yes
+Digital Wellbeing - Events.tsv,7828,7828,7828,yes
+Downloads.tsv,3,3,3,yes
+Dust - Conversation Key Bundles.tsv,3,3,3,yes
+Dust - Conversations.tsv,3,3,3,yes
+Dust - Known Accounts.tsv,5,5,5,yes
+Emulated Storage Metadata - Files (Legacy).tsv,261,261,261,yes
+ExoPlayer - Rejoined Cached Media.tsv,73,73,73,yes
+FCM - Skype and Teams Other Event Records.tsv,7,7,7,yes
+FCM Decoded - TikTok.tsv,29,29,29,yes
+FCM Dump.tsv,1707,1707,1707,yes
+Facebook - Preferences.tsv,1109,1109,1109,yes
+Facebook Messenger - Admin Message Metadata (threads_db2).tsv,5,5,5,yes
+Facebook Messenger - Chats (threads_db2).tsv,17,17,17,yes
+Facebook Messenger - Contacts (threads_db2).tsv,5,5,5,yes
+Facebook Messenger - User ID.tsv,3,3,3,yes
+GalleryVault - Account Profile.tsv,17,17,17,yes
+GalleryVault - File Action Log.tsv,9,9,9,yes
+GalleryVault - Folders.tsv,29,29,29,yes
+GalleryVault - Hidden Files (database).tsv,3,3,3,yes
+GalleryVault - Preferences.tsv,43,43,43,yes
+GalleryVault - Vault Files.tsv,5,5,5,yes
+Gboard - Keystroke Cache.tsv,111,111,111,yes
+Gmail - App Emails.tsv,339,339,339,yes
+Gmail - Label Details.tsv,31,31,31,yes
+GmailActive.tsv,3,3,3,yes
+Google Account History.tsv,3,3,3,yes
+Google Accounts.tsv,2,2,2,yes
+Google Cast.tsv,21,21,21,yes
+Google Dialer Annotated Call Log.tsv,25,25,25,yes
+Google Dialer Phone Lookup History.tsv,11,11,11,yes
+Google Duo - Call History.tsv,6,6,6,yes
+Google Duo - Contacts.tsv,5,5,5,yes
+Google Maps - Navigated Cache Entries.tsv,3,3,3,yes
+Google Maps Directions.tsv,3,3,3,yes
+Google Maps Label Places.tsv,3,3,3,yes
+Google Maps Last Trip.tsv,5,5,5,yes
+Google Maps Sync - Places.tsv,7,7,7,yes
+Google Maps Voice Guidance (Temp).tsv,21,21,21,yes
+Google Maps Voice Guidance.tsv,46,46,46,yes
+Google Photos - Backup Folders.tsv,25,25,25,yes
+Google Photos - Cache.tsv,1021,1021,1021,yes
+Google Photos - Local Media.tsv,109,109,109,yes
+Google Photos - Remote Media.tsv,241,241,241,yes
+Google Photos - Shared Media.tsv,25,25,25,yes
+Google Play Searches.tsv,3,3,3,yes
+Google Play Services - Advertising ID.tsv,3,3,3,yes
+Google Play Services - Screen Lock State History.tsv,3,3,3,yes
+Google Play Store - App Data Usage.tsv,2553,2553,2553,yes
+Google Play Store - Install Source.tsv,137,137,137,yes
+Google Quick Search Queries.tsv,5,5,5,yes
+Google Quick Search Recent.tsv,4,4,4,yes
+GoogleMessages.tsv,95,95,95,yes
+Graphics Stats Per App Per Day.tsv,137,137,137,yes
+IMO - Account ID.tsv,3,3,3,yes
+IMO - Messages.tsv,13,13,13,yes
+Icing Contact Methods.tsv,9,9,9,yes
+Icing Contacts.tsv,23,23,23,yes
+Image Manager Cache.tsv,5319,5319,5319,yes
+Instagram - Accounts.tsv,5,5,5,yes
+Instagram - Direct Call Events.tsv,9,9,9,yes
+Instagram - Direct Messages.tsv,13,13,13,yes
+Instagram - Direct Threads.tsv,3,3,3,yes
+Instagram - Time In App.tsv,97,97,97,yes
+InstalledappsLibrary.tsv,234,234,234,yes
+InstalledappsVending.tsv,189,189,189,yes
+Keystore Legacy Entry Files.tsv,207,207,207,yes
+Keyword Search Terms.tsv,2,2,2,yes
+Kik Attachments.tsv,3,3,3,yes
+Kik Chat Metadata.tsv,3,3,3,yes
+Kik Local Account.tsv,2,2,2,yes
+Kik Messages.tsv,7,7,7,yes
+Kik Roster and Contact Profiles.tsv,11,11,11,yes
+Kik Users.tsv,71,71,71,yes
+Line - Call Logs.tsv,5,5,5,yes
+Line - Contacts.tsv,7,7,7,yes
+Line - Messages.tsv,21,21,21,yes
+Lock Settings.tsv,29,29,29,yes
+Login Data.tsv,6,6,6,yes
+MMS Messages.tsv,8,8,8,yes
+Magisk - Configuration.tsv,33,33,33,yes
+Magisk - Superuser Log.tsv,9,9,9,yes
+MeWe - Chat Participants.tsv,3,3,3,yes
+MeWe - Chat.tsv,11,11,11,yes
+MeWe - Comments.tsv,95,95,95,yes
+MeWe - Groups and Pages.tsv,5,5,5,yes
+MeWe - Post Media.tsv,37,37,37,yes
+MeWe - Posts.tsv,1133,1133,1133,yes
+MeWe - Reactions.tsv,4553,4553,4553,yes
+MeWe - SGSession.tsv,43,43,43,yes
+Mozilla Browser Profile Times.tsv,3,3,3,yes
+Native Downloads.tsv,9,9,9,yes
+Netstats.tsv,10791,10791,10791,yes
+OS Version.tsv,4,4,4,yes
+Offline Pages (MHTML).tsv,5,5,5,yes
+Offline Pages.tsv,4,4,4,yes
+Package Install Sessions.tsv,2,2,2,yes
+Package State Per User.tsv,1165,1165,1165,yes
+Permission Entries by Element.tsv,8208,8208,8208,yes
+Permission Trees.tsv,2,2,2,yes
+Permissions.tsv,884,884,884,yes
+Persistent Properties - Matched Text Observations.tsv,9,9,9,yes
+Recent Activity.tsv,6,6,6,yes
+Recognized Build Property Observations.tsv,27,27,27,yes
+SMS Device Clock Gap.tsv,23,23,23,yes
+SMS Messages.tsv,41,41,41,yes
+SMS and MMS Messages.tsv,48,48,48,yes
+SSAID Per App.tsv,43,43,43,yes
+Search Terms.tsv,2,2,2,yes
+Settings Global.tsv,161,161,161,yes
+Settings System.tsv,87,87,87,yes
+Setup Flags.tsv,9,9,9,yes
+Shortcut Service - Files.tsv,3,3,3,yes
+Shortcut Service - Shortcuts.tsv,173,173,173,yes
+Silent Phone - Account and Settings.tsv,123,123,123,yes
+Silent Phone - Conversation Objects.tsv,3,3,3,yes
+Silent Phone - ZRTP Peer Identities.tsv,3,3,3,yes
+Skout Messages.tsv,15,15,15,yes
+Skout Users.tsv,7,7,7,yes
+Snapchat - Core Preferences.tsv,1109,1109,1109,yes
+Snapchat - Feeds.tsv,3,3,3,yes
+Snapchat - Friends.tsv,3,3,3,yes
+Snapchat - Identity Persistent Store.tsv,12,12,12,yes
+Snapchat - Login Signup Store.tsv,2,2,2,yes
+Snapchat - MEO My Eyes Only.tsv,4,4,4,yes
+Snapchat - Memories.tsv,12,12,12,yes
+Snapchat - Messages.tsv,10,10,10,yes
+Snapchat - Snap Media.tsv,12,12,12,yes
+Snapchat - User Session Store.tsv,14,14,14,yes
+Spotify - Account.tsv,3,3,3,yes
+Spotify - Player State.tsv,3,3,3,yes
+Spotify - Playlist Library Activity.tsv,5,5,5,yes
+Telecom Phone Accounts.tsv,9,9,9,yes
+Telegram - Auto-Download Settings.tsv,25,25,25,yes
+Telegram - Chat Hint Entries.tsv,2,2,2,yes
+Telegram - Chats.tsv,2,2,2,yes
+Telegram - Contacts.tsv,3,3,3,yes
+Telegram - Peer Details.tsv,3,3,3,yes
+Telegram - Save to Gallery Settings.tsv,4,4,4,yes
+Telegram - Users.tsv,3,3,3,yes
+Telegram - VoIP Call Logs.tsv,2,2,2,yes
+Text Now - Call Logs.tsv,3,3,3,yes
+Text Now - Contacts.tsv,31,31,31,yes
+Text Now - Messages.tsv,17,17,17,yes
+TikTok - Account.tsv,313,313,313,yes
+TikTok - App Log Events.tsv,25,25,25,yes
+TikTok - App Open Records.tsv,7,7,7,yes
+TikTok - Contacts.tsv,3,3,3,yes
+TikTok - Downloads.tsv,105,105,105,yes
+TikTok - Messages.tsv,9,9,9,yes
+Turbo - Phone Battery.tsv,1930,1930,1930,yes
+Turbo_AppUsage.tsv,1543,1543,1543,yes
+Twitter - Cached Videos (ExoPlayer).tsv,27,27,27,yes
+ULR User Prefs.tsv,27,27,27,yes
+Usage Stats.tsv,11100,11100,11100,yes
+Viber - Call Logs.tsv,5,5,5,yes
+Viber - Contacts.tsv,5,5,5,yes
+Viber - Messages.tsv,14,14,14,yes
+Wallpapers.tsv,5,5,5,yes
+Web History.tsv,16,16,16,yes
+Web Visits.tsv,19,19,19,yes
+WhatsApp - Contacts.tsv,3,3,3,yes
+WhatsApp - Google Drive Backup.tsv,3,3,3,yes
+WhatsApp - Local Backups.tsv,23,23,23,yes
+WhatsApp - Messages.tsv,19,19,19,yes
+WhatsApp - User Profile.tsv,3,3,3,yes
+WhatsApp Log Files.tsv,29,29,29,yes
+Wi-Fi IP Memory Store.tsv,15,15,15,yes
+Wire Contacts.tsv,2,2,2,yes
+Wire Messages.tsv,10,10,10,yes
+Wire Proteus Sessions.tsv,19,19,19,yes
+Wire User Profile.tsv,2,2,2,yes
+appopSetupWiz.tsv,39,39,39,yes
+installedappsGass.tsv,176,176,176,yes
+pSettings.tsv,19,19,19,yes
+packageGplinks.tsv,292,292,292,yes
+package_info.tsv,292,292,292,yes
+roles.tsv,17,17,17,yes
+runtimePerms.tsv,1379,1379,1379,yes
+settingsSecure.tsv,7,7,7,yes
+siminfo.tsv,3,3,3,yes
+suggestions.tsv,5,5,5,yes
+usageapps.tsv,2839,2839,2839,yes
+wellbeingaccount.tsv,2,2,2,yes
+wifiHotspot.tsv,3,3,3,yes

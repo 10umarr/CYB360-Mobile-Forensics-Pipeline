@@ -1,0 +1,49 @@
+item_id,category,search_term,result,tsv_tables_with_hit,first_table
+I13-SMS-01,SMS,I hope this is a blue bubble,FOUND,1,SMS.tsv
+I13-SMS-02,SMS,generate a green bubble,FOUND,1,SMS.tsv
+I13-SMS-03,SMS,,MANUAL CHECK,0,
+I13-SMS-04,SMS,Heather's paper,FOUND,1,SMS.tsv
+I13-SMS-05,SMS,sysdiagnose paper,FOUND,1,SMS.tsv
+I13-SMS-06,SMS,Hopefully this is a green message,FOUND,1,SMS.tsv
+I13-SMS-07,SMS,weird stuff at the end,FOUND,1,SMS.tsv
+I13-CALL-01,Call log,,MANUAL CHECK,0,
+I13-CALL-02,Call log,,MANUAL CHECK,0,
+I13-CALL-03,Call log,,MANUAL CHECK,0,
+I13-WEB-01,Web & search,when does mlb start 2020,FOUND,5,Application User Defaults.tsv
+I13-WEB-02,Web & search,is the NHL going to resume,FOUND,6,Application User Defaults.tsv
+I13-WEB-03,Web & search,apple.com,FOUND,36,App Data.tsv
+I13-WEB-04,Web & search,Joe Exotic,FOUND,1,Wire Secure Messenger Messages.tsv
+I13-WEB-05,Web & search,Carole Baskin,FOUND,1,Safari Browser - Tabs (BrowserState).tsv
+I13-WEB-06,Web & search,cultofmac.com,FOUND,11,Cookies - Binary Cookies.tsv
+I13-WEB-07,Web & search,dfir.pubpub.org,FOUND,12,Cookies - Binary Cookies.tsv
+I13-WEB-08,Web & search,this week in 4n6,FOUND,3,Apple Podcasts Episodes.tsv
+I13-WEB-09,Web & search,thebinaryhick.blog,NOT FOUND,0,
+I13-WEB-10,Web & search,propublica,FOUND,1,Onion Browser - Bookmarks.tsv
+I13-WA-01,WhatsApp,What's up?!,FOUND,1,WhatsApp - Messages.tsv
+I13-WA-02,WhatsApp,hop on a conference call,FOUND,2,WhatsApp - Group Events.tsv
+I13-WA-03,WhatsApp,Finished one report this morning,FOUND,1,WhatsApp - Messages.tsv
+I13-WA-04,WhatsApp,,MANUAL CHECK,0,
+I13-WA-05,WhatsApp,,MANUAL CHECK,0,
+I13-WA-06,WhatsApp,,MANUAL CHECK,0,
+I13-WA-07,WhatsApp,,MANUAL CHECK,0,
+I13-WA-08,WhatsApp,,MANUAL CHECK,0,
+I13-WA-09,WhatsApp,,MANUAL CHECK,0,
+I13-LOC-01,Location,Manhattan Pizza,FOUND,5,GeoD Maptiles.tsv
+I13-LOC-02,Location,312 N Main,FOUND,2,Get Apple Maps search history.tsv
+I13-LOC-03,Location,Ancient Oaks,FOUND,6,GeoD Maptiles.tsv
+I13-LOC-04,Location,12 Oaks,FOUND,8,Apple Recents.tsv
+I13-LOC-05,Location,Pick up lunch,FOUND,1,Calendar Events.tsv
+I13-LOC-06,Location,J-Device,NOT FOUND,0,
+I13-DEV-01,Device & connections,CcookiesDcastleR5,FOUND,10,Connections.tsv
+I13-DEV-02,Device & connections,Rogue,FOUND,2,Apple Podcasts Episodes.tsv
+I13-DEV-03,Device & connections,Apple Watch,FOUND,21,App Conduit.tsv
+I13-DEV-04,Device & connections,AirPods,FOUND,10,Apple Podcasts Episodes.tsv
+I13-DEV-05,Device & connections,Left Light Bulb,FOUND,1,Application User Defaults.tsv
+I13-DEV-06,Device & connections,thisisdfir@gmail.com,FOUND,21,Account Data.tsv
+I13-DEV-07,Device & connections,17D50,FOUND,56,Application Permissions.tsv
+I13-DEL-01,Deleted & uninstalled,Messenger Kids,FOUND,2,Apple Email.tsv
+I13-DEL-02,Deleted & uninstalled,Messenger Kids,FOUND,2,Apple Email.tsv
+I13-DEL-03,Deleted & uninstalled,,MANUAL CHECK,0,
+I13-DEL-04,Deleted & uninstalled,,MANUAL CHECK,0,
+I13-DEL-05,Deleted & uninstalled,,MANUAL CHECK,0,
+I13-DEL-06,Deleted & uninstalled,,MANUAL CHECK,0,

@@ -1,0 +1,49 @@
+item_id,category,search_term,result,tsv_tables_with_hit,first_table
+A10-SMS-01,SMS,Here's Signal,FOUND,3,GoogleMessages.tsv
+A10-SMS-02,SMS,run through the Messages app,FOUND,3,GoogleMessages.tsv
+A10-SMS-03,SMS,attempt at unified messaging,FOUND,3,GoogleMessages.tsv
+A10-SMS-04,SMS,Maybe?,FOUND,3,GoogleMessages.tsv
+A10-SMS-05,SMS,where the messages are stored,FOUND,3,GoogleMessages.tsv
+A10-SMS-06,SMS,on my way to the coffee shop,FOUND,4,Google Quick Search Queries.tsv
+A10-SMS-07,SMS,"No, thank you.",NOT FOUND,0,
+A10-CALL-01,Call log,,MANUAL CHECK,0,
+A10-CALL-02,Call log,,MANUAL CHECK,0,
+A10-CALL-03,Call log,,MANUAL CHECK,0,
+A10-CALL-04,Call log,,MANUAL CHECK,0,
+A10-CALL-05,Call log,,MANUAL CHECK,0,
+A10-CALL-06,Call log,332629243087,FOUND,3,Call logs .tsv
+A10-CALL-07,Call log,9195121037,FOUND,4,Blocked Numbers.tsv
+A10-CALL-08,Call log,5755863247,FOUND,3,Call logs .tsv
+A10-CALL-09,Call log,,MANUAL CHECK,0,
+A10-CALL-10,Call log,,MANUAL CHECK,0,
+A10-WEB-01,Web & search,magisk,FOUND,81,ADB Authorizations.tsv
+A10-WEB-02,Web & search,magiskmanager.com,FOUND,13,Browser Data - History (Mister Skinnylegs).tsv
+A10-WEB-03,Web & search,MagiskManager-V7.5.1.apk,FOUND,2,Chrome Browser Cache.tsv
+A10-WEB-04,Web & search,famicom,FOUND,15,Browser Data - Google searches (Mister Skinnylegs).tsv
+A10-WEB-05,Web & search,how to hide my apps on android,NOT FOUND,0,
+A10-WEB-06,Web & search,androidpit.com,NOT FOUND,0,
+A10-WEB-07,Web & search,best valentines day gifts,NOT FOUND,0,
+A10-WEB-08,Web & search,esquire.com,NOT FOUND,0,
+A10-WA-01,WhatsApp,I switched over,FOUND,1,WhatsApp - Messages.tsv
+A10-WA-02,WhatsApp,Awesome!,FOUND,1,WhatsApp - Messages.tsv
+A10-WA-03,WhatsApp,,MANUAL CHECK,0,
+A10-WA-04,WhatsApp,The Osbourne!,FOUND,2,Gboard - Keystroke Cache.tsv
+A10-WA-05,WhatsApp,,MANUAL CHECK,0,
+A10-WA-06,WhatsApp,,MANUAL CHECK,0,
+A10-WA-07,WhatsApp,,MANUAL CHECK,0,
+A10-WA-08,WhatsApp,Here I am!!,NOT FOUND,0,
+A10-WA-09,WhatsApp,,MANUAL CHECK,0,
+A10-LOC-01,Location,Purfoy,FOUND,1,Google Quick Search Queries.tsv
+A10-LOC-02,Location,Purfoy,FOUND,1,Google Quick Search Queries.tsv
+A10-LOC-03,Location,Sir Walter Coffee,FOUND,4,Gboard - Keystroke Cache.tsv
+A10-LOC-04,Location,Sir Walter Coffee,FOUND,4,Gboard - Keystroke Cache.tsv
+A10-DEV-01,Device & connections,CcookiesDcastleR5,FOUND,1,Netstats.tsv
+A10-DEV-02,Device & connections,b4:ec:02:73:ff:93,FOUND,1,Bluetooth Connections.tsv
+A10-DEV-03,Device & connections,thisisdfir@gmail.com,FOUND,29,Account Sync Authorities.tsv
+A10-DEV-04,Device & connections,thisisdfirtwo@gmail.com,FOUND,3,Account Sync Authorities.tsv
+A10-DEV-05,Device & connections,QQ1A.200105.003,FOUND,5,"Android Dropbox - App Crashes, ANRs and Errors.tsv"
+A10-DEL-01,Deleted & uninstalled,I am going to delete this message,NOT FOUND,0,
+A10-DEL-02,Deleted & uninstalled,delete this message after you read it,NOT FOUND,0,
+A10-DEL-03,Deleted & uninstalled,Test Document 7,FOUND,1,Cello - Google Drive.tsv
+A10-DEL-04,Deleted & uninstalled,Calculator Pro,FOUND,1,InstalledappsVending.tsv
+A10-DEL-05,Deleted & uninstalled,com.tencent.mm,FOUND,11,Android Battery Stats Daily Package Changes.tsv
