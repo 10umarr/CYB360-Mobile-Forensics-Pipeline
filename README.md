@@ -32,10 +32,11 @@ Josh Hickman's public test images, from Digital Corpora (digitalcorpora.org): An
 ## What's in this repository
 
 ```
-docs/      Final report and presentation
 data/      Results workbooks, custody log, hash lists, repeatability results, pre-screen results, summary
 scripts/   Python scripts used to run, log, compare and summarise
 ```
+
+The final report and presentation are submitted separately.
 
 | File | What it is |
 |---|---|
@@ -44,7 +45,6 @@ scripts/   Python scripts used to run, log, compare and summarise
 | `scripts/gt_search.py`, `scripts/gt_search_terms.csv` | Keyword pre-screen of the reports for the answer-key items |
 | `scripts/summarise_results.py` | Collects the final numbers for the write-up |
 | `scripts/fill_workbook.py`, `scripts/fill_final.py` | Fill the lab and results workbooks from the custody log and run folders |
-| `scripts/gt_evidence.py` | Coding helper: lists report rows near each answer-key item (it never chooses a code) |
 | `data/custody_log.csv` | Full chain-of-custody log (UTC times) |
 | `data/repeat_A10_ALEAPP.csv`, `data/repeat_I13_ILEAPP.csv` | Per-table repeatability results |
 | `data/output_hashes.zip` | SHA-256 of all 220,224 report files (zipped to fit GitHub's upload limit) |
@@ -70,4 +70,4 @@ The tool reports (about 1.5 GB per run, 220,224 files in total) and the evidence
 
 ## AI use
 
-Parts of the helper scripts were drafted with help from Claude (Anthropic). The team ran every command, made every coding decision and checked every number against the custody log and workbooks.
+Parts of the helper scripts and write-ups were drafted with help from Claude (Anthropic). The team ran every command, made every coding decision and checked every number against the custody log and workbooks.
